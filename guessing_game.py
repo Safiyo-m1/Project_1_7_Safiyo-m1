@@ -6,6 +6,7 @@ Resources: Python Crash Course Chapters 1-7
 Date: 6/28/2026
 """
 import random
+# Game initialized with random module for number generation
 
 play_again = "yes"
 
@@ -13,7 +14,7 @@ while play_again == "yes":
 
     print("\nWelcome to the Number Guessing Game!")
 
-    name = input("What is your name? ")
+    name = input("What is your name? ").strip()
     print("Hello, " + name + "!")
 
     print("\nChoose a difficulty level:")

@@ -10,13 +10,17 @@ import random
 
 play_again = "yes"
 
+# Main game loop handles guessing until correct answer is found
+
 while play_again == "yes":
 
     print("\nWelcome to the Number Guessing Game!")
 
     name = input("What is your name? ").strip()
     print("Hello, " + name + "!")
-
+    
+    # Difficulty selection controls number range for gameplay balance
+    
     print("\nChoose a difficulty level:")
     print("Easy (1-10)")
     print("Medium (1-50)")
@@ -71,4 +75,4 @@ while play_again == "yes":
 
     play_again = input("\nPlay again? (yes/no): ").lower()
 
-print("\nThanks for playing!")
+print("\nThanks for playing! Good job, " + name + "!")
